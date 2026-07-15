@@ -1,0 +1,190 @@
+#dora-extractor-panel {
+  all: initial;
+  position: fixed;
+  z-index: 2147483646;
+  top: 16px;
+  right: 16px;
+  width: 410px;
+  max-height: calc(100vh - 32px);
+  overflow: hidden;
+  border: 1px solid #8b96a6;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #18202a;
+  box-shadow: 0 12px 38px rgba(0, 0, 0, 0.28);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+#dora-extractor-panel * {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+#dora-extractor-panel > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 42px;
+  padding: 8px 10px;
+  background: #163a69;
+  color: #ffffff;
+  cursor: default;
+}
+
+#dora-extractor-panel > header strong {
+  font-size: 14px;
+}
+
+#dora-extractor-panel > header button {
+  width: 28px;
+  height: 26px;
+  margin-left: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 5px;
+  background: transparent;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+#dora-extractor-panel .dora-body {
+  max-height: calc(100vh - 74px);
+  overflow: auto;
+  padding: 10px;
+}
+
+#dora-extractor-panel.dora-hidden {
+  display: none !important;
+}
+
+#dora-extractor-panel.dora-minimized {
+  width: 280px;
+}
+
+#dora-extractor-panel.dora-minimized .dora-body {
+  display: none;
+}
+
+#dora-extractor-panel.dora-picking {
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+#dora-extractor-panel.dora-busy button {
+  opacity: 0.65;
+}
+
+#dora-extractor-panel section {
+  margin: 10px 0;
+  padding: 9px;
+  border: 1px solid #d8dee8;
+  border-radius: 7px;
+  background: #f8fafc;
+}
+
+#dora-extractor-panel h3 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #163a69;
+}
+
+#dora-extractor-panel label {
+  display: block;
+  margin: 6px 0;
+  color: #303b48;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+#dora-extractor-panel input,
+#dora-extractor-panel select,
+#dora-extractor-panel textarea {
+  width: 100%;
+  margin-top: 3px;
+  border: 1px solid #aeb8c5;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #16202c;
+  padding: 6px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+#dora-extractor-panel textarea {
+  resize: vertical;
+  font-family: Consolas, Monaco, monospace;
+}
+
+#dora-extractor-panel .dora-selector-line {
+  display: grid;
+  grid-template-columns: 1fr 54px;
+  gap: 5px;
+}
+
+#dora-extractor-panel .dora-selector-line button,
+#dora-extractor-panel .dora-actions button {
+  border: 1px solid #8090a5;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #172536;
+  padding: 6px 8px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+#dora-extractor-panel .dora-actions button:hover,
+#dora-extractor-panel .dora-selector-line button:hover {
+  background: #e8eef6;
+}
+
+#dora-extractor-panel .dora-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+#dora-extractor-panel .dora-actions .danger {
+  border-color: #a34b4b;
+  color: #8d2525;
+}
+
+#dora-extractor-panel .dora-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+#dora-extractor-panel .dora-note {
+  margin: 7px 0 0;
+  color: #566577;
+  font-size: 11px;
+}
+
+#dora-extractor-panel #dora-counts,
+#dora-extractor-panel #dora-log {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: Consolas, Monaco, monospace;
+  font-size: 11px;
+}
+
+#dora-extractor-panel #dora-log {
+  max-height: 150px;
+  overflow: auto;
+  padding: 7px;
+  border-radius: 5px;
+  background: #101822;
+  color: #d7e3f4;
+}
+
+#dora-selector-highlight {
+  position: absolute;
+  z-index: 2147483647;
+  pointer-events: none;
+  border: 3px solid #e05252;
+  background: rgba(224, 82, 82, 0.10);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.8);
+}

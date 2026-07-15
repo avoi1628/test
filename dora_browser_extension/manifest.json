@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "DORA Status Extractor",
+  "version": "0.1.0",
+  "description": "Read-only extraction of Schutzbedarf, SiKo, Abweichungen, risks and measures from the current Artemeon session.",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://aarealbank.artemeon.de/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open DORA Status Extractor"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://aarealbank.artemeon.de/*"
+      ],
+      "js": [
+        "page-bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://aarealbank.artemeon.de/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "panel.css"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}
